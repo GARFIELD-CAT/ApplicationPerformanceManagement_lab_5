@@ -9,10 +9,15 @@ public class Task {
     private Boolean completed;
     private Integer amount;
 
-    public Task(long id, String description) {
+    public Task(long id, String description, Integer amount) {
         this.id = id;
         this.description = description;
         this.completed = false;
-        this.amount = 0;
+
+        if (amount == null) {
+            this.amount = 0;
+        } else {
+            this.amount = amount;
+        }
     }
 }
